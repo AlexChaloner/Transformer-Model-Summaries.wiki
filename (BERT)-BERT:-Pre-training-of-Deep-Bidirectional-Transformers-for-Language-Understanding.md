@@ -1,5 +1,3 @@
-# BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding
-# (BERT)
 
 Arxiv Link: https://arxiv.org/pdf/1810.04805.pdf
 
@@ -36,11 +34,16 @@ Learnable Positional Embeddings.
 
 ### Pre-training Method
 
-Masked Language Modelling:
-* Cover % of tokens
+**Masked Language Modelling:**
+1. Choose 15% of tokens to mask.
+2. Of these tokens, replace 80% with special token [MASK], 10% with a random token from vocabulary, and 10% with the same token.
+3. Train model to predict those tokens based on sentence presented to them via cross-entropy loss.
 
-Next Sentence Prediction:
-* Feed Sentence 1 and Sentence 2
+**Next Sentence Prediction:**
+1. Feed model two sentences
+2. 50% of the time, choose the second sentence to be a sentence following from the first sentence in the original corpus. The other 50%, choose a random sentence.
+3. Label these as 'ISNEXT' or 'NOTNEXT'.
+4. Train model to predict these labels based on the input sentences.
 
 ### Finetuning Data
 

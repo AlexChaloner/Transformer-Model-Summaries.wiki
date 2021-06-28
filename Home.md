@@ -1,7 +1,7 @@
-
+In Progress:
+* [BERT]((BERT))
 
 Planned:
-* BERT
 * ALBERT
 * RoBERTa
 * DeBERTa

@@ -13,7 +13,7 @@ BERT combines the best ideas [ELMo]((ELMo)-Deep-contextualized-word-representati
 
 ### Tokenization
 
-WordPiece.
+WordPiece. (Wu et al)
 
 ### Embeddings for multi-segment tasks
 
@@ -25,7 +25,7 @@ Learnable Positional Embeddings.
 
 ### Attention Mechanism
 
-
+Basic Attention.
 
 
 ## Training Details

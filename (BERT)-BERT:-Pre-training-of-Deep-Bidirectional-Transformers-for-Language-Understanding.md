@@ -8,7 +8,7 @@ Devlin J, Chang MW, Lee K, Toutanova K. Bert: Pre-training of deep bidirectional
 
 ## Summary
 
-BERT combines [ELMo](placeholder) and [Attention Is All You Need](placeholder) to create a large _pre-trained_ Encoder model.
+BERT combines [ELMo]((ELMo)-Deep-contextualized-word-representations) and [Attention Is All You Need](placeholder) to create a large _pre-trained_ Encoder model.
 
 
 ## Architecture Details

@@ -1,7 +1,7 @@
 In Progress:
 * [Transformer]((Transformer)-Attention-Is-All-You-Need)
 * [ELMo]((ELMo)-Deep-contextualized-word-representations)
-* [BERT]((BERT)-BERT:-Pre-training-of-Deep-Bidirectional-Transformers-for-Language-Understanding)
+* [BERT](https://github.com/AlexChaloner/Transformer-Model-Summaries/wiki/(BERT)-BERT:-Pre-training-of-Deep-Bidirectional-Transformers-for-Language-Understanding)
 
 
 Planned:

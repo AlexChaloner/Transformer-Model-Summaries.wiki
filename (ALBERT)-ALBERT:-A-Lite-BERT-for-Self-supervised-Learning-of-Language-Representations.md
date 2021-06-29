@@ -5,7 +5,7 @@ Arxiv Link: https://arxiv.org/pdf/1909.11942.pdf
 
 ## Summary
 
-ALBERT modifies [BERT](https://github.com/AlexChaloner/Transformer-Model-Summaries/wiki/(BERT)-BERT:-Pre-training-of-Deep-Bidirectional-Transformers-for-Language-Understanding) by sharing parameters between layers and factorizing the embedding layer into two smaller matrices.
+ALBERT modifies [BERT] by sharing parameters between layers and factorizing the embedding layer into two smaller matrices.
 
 |Model Name.   |Parameters|Layers|Hidden|Embedding|
 |--------------|----------|------|------|---------|
@@ -69,3 +69,9 @@ ALBERT modifies [BERT](https://github.com/AlexChaloner/Transformer-Model-Summari
 
 
 ## Author's Conclusions
+
+
+
+
+
+[BERT]: https://github.com/AlexChaloner/Transformer-Model-Summaries/wiki/(BERT)-BERT:-Pre-training-of-Deep-Bidirectional-Transformers-for-Language-Understanding

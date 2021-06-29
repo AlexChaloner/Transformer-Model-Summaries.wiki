@@ -6,4 +6,11 @@ Yang Z, Dai Z, Yang Y, Carbonell J, Salakhutdinov R, Le QV. Xlnet: Generalized a
 
 ## Summary
 
-Finds that Next Sentence Prediction (NSP) from [BERT]((BERT)) does not necessarily improve performance.
+Finds that Next Sentence Prediction (NSP) from [BERT] does not necessarily improve performance.
+
+
+
+
+
+
+[BERT]: https://github.com/AlexChaloner/Transformer-Model-Summaries/wiki/(BERT)-BERT:-Pre-training-of-Deep-Bidirectional-Transformers-for-Language-Understanding

@@ -17,6 +17,7 @@ Planned:
 * GPT-1
 * GPT-2
 * GPT-3
+* BART
 
 
 ## Overview Pages

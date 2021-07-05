@@ -27,6 +27,7 @@ Planned:
 * Pretraining Methods
 * Datasets
 * Tokenization Methods
+* Positional Encoding Methods
 * Conflicting findings from review papers
 * Timeline
 

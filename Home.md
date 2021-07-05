@@ -6,7 +6,7 @@ There are plenty of Transformer methods out there, and it's difficult to keep ev
 
 In Progress:
 * [Transformer](https://github.com/AlexChaloner/Transformer-Model-Summaries/wiki/(Transformer)-Attention-Is-All-You-Need)
-* [ELMo]((ELMo)-Deep-contextualized-word-representations)
+* [ELMo]((ELMo)-Deep-contextualized-word-representations) (Not a Transformer, but important)
 * [BERT](https://github.com/AlexChaloner/Transformer-Model-Summaries/wiki/(BERT)-BERT:-Pre-training-of-Deep-Bidirectional-Transformers-for-Language-Understanding)
 * [ALBERT](https://github.com/AlexChaloner/Transformer-Model-Summaries/wiki/(ALBERT)-ALBERT:-A-Lite-BERT-for-Self-supervised-Learning-of-Language-Representations)
 
